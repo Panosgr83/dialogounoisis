@@ -1,0 +1,195 @@
+---
+const services = [
+  {
+    title: "Συμβουλευτική και Ψυχοθεραπεία",
+    description: "Εξατομικευμένες συνεδρίες για την αντιμετώπιση άγχους, κατάθλιψης, κρίσης πανικού και συναισθηματικών διαταραχών",
+    icon: "🧠"
+  },
+  {
+    title: "Συμβουλευτική Ζεύγους",
+    description: "Υποστήριξη για την ενίσχυση της επικοινωνίας και την επίλυση προβλημάτων στη σχέση",
+    icon: "💕"
+  },
+  {
+    title: "Συμβουλευτική Γονέων",
+    description: "Καθοδήγηση γονέων για την αντιμετώπιση προκλήσεων στην ανατροφή των παιδιών",
+    icon: "👨‍👩‍👧‍👦"
+  },
+  {
+    title: "Επαγγελματικός Προσανατολισμός",
+    description: "Βοήθεια στην επιλογή καριέρας και επαγγελματική καθοδήγηση με χρήση ψυχομετρικών τεστ",
+    icon: "💼"
+  },
+  {
+    title: "Παιδική - Εφηβική Ψυχολογία",
+    description: "Ειδική φροντίδα για παιδιά και εφήβους με συναισθηματικές δυσκολίες και μαθησιακά προβλήματα",
+    icon: "🧸"
+  },
+  {
+    title: "Σχολικός Εκφοβισμός",
+    description: "Αντιμετώπιση και πρόληψη του σχολικού και διαδικτυακού εκφοβισμού",
+    icon: "🛡️"
+  },
+  {
+    title: "Δ.Ε.Π.-Υ.",
+    description: "Διάγνωση και υποστήριξη για Διαταραχή Ελλειμματικής Προσοχής - Υπερκινητικότητας",
+    icon: "⚡"
+  },
+  {
+    title: "Τρίτη Ηλικία - Άνοια",
+    description: "Ειδική φροντίδα και υποστήριξη για ηλικιωμένους και οικογένειες που αντιμετωπίζουν άνοια",
+    icon: "🤝"
+  },
+  {
+    title: "Ομαδική Θεραπεία",
+    description: "Ενίσχυση της κοινωνικοποίησης μέσα από δυναμικές ομάδες με κοινές εμπειρίες",
+    icon: "👥"
+  },
+  {
+    title: "Σεξουαλικότητα",
+    description: "Συμβουλευτική για θέματα σεξουαλικότητας και σεξουαλικές δυσλειτουργίες",
+    icon: "💗"
+  }
+];
+---
+
+<section id="services" class="services section-padding">
+  <div class="container">
+    <div class="section-header text-center mb-12">
+      <h2 class="section-title">Οι Υπηρεσίες μας</h2>
+      <p class="section-subtitle">
+        Προσφέρουμε ολοκληρωμένες υπηρεσίες ψυχικής υγείας προσαρμοσμένες στις μοναδικές σας ανάγκες
+      </p>
+    </div>
+    
+    <div class="services-grid grid grid-3">
+      {services.map((service) => (
+        <div class="service-card card">
+          <div class="service-icon">{service.icon}</div>
+          <h3 class="service-title">{service.title}</h3>
+          <p class="service-description">{service.description}</p>
+        </div>
+      ))}
+    </div>
+    
+    <div class="services-footer text-center">
+      <h3 class="mb-4">Γιατί να μας επιλέξετε;</h3>
+      <div class="features-grid grid grid-3">
+        <div class="feature">
+          <div class="feature-icon">👨‍⚕️</div>
+          <h4>Έμπειρη Ομάδα</h4>
+          <p>Επαγγελματίες αφιερωμένοι στη βελτίωση της ποιότητας ζωής σας</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎯</div>
+          <h4>Εξατομικευμένη Προσέγγιση</h4>
+          <p>Προσαρμόζουμε τις υπηρεσίες στις μοναδικές σας ανάγκες</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔒</div>
+          <h4>Απόλυτη Εχεμύθεια</h4>
+          <p>Σεβασμός, εμπιστευτικότητα και απόλυτη διακριτικότητα</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .services {
+    background: #FFF5EC;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    color: #111111;
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.2rem;
+    color: #6D5843;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .services-grid {
+    margin-bottom: 4rem;
+  }
+
+  .service-card {
+    text-align: center;
+    border: 1px solid #E7D2C1;
+    transition: all 0.3s ease;
+  }
+
+  .service-card:hover {
+    border-color: #D9735D;
+    transform: translateY(-5px);
+  }
+
+  .service-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-title {
+    font-size: 1.25rem;
+    color: #111111;
+    margin-bottom: 1rem;
+  }
+
+  .service-description {
+    color: #6D5843;
+    line-height: 1.6;
+  }
+
+  .services-footer {
+    background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .services-footer h3 {
+    font-size: 2rem;
+    color: #111111;
+  }
+
+  .features-grid {
+    margin-top: 2rem;
+  }
+
+  .feature {
+    text-align: center;
+  }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .feature h4 {
+    font-size: 1.25rem;
+    color: #111111;
+    margin-bottom: 0.5rem;
+  }
+
+  .feature p {
+    color: #6D5843;
+  }
+
+  @media (max-width: 768px) {
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .services-footer {
+      padding: 2rem;
+    }
+
+    .services-footer h3 {
+      font-size: 1.5rem;
+    }
+  }
+</style>

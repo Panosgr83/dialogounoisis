@@ -1,0 +1,128 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout title="Ψυχοθεραπεία & Συμβουλευτική - Διά... Λόγου Νόησις" description="Σελίδα υπηρεσιών για συμβουλευτική, ψυχοθεραπεία, θεραπεία ζεύγους, ομαδική θεραπεία και θέματα σεξουαλικότητας.">
+  <Header />
+  <main class="page-content">
+    <section class="hero-section section-padding">
+      <div class="container text-center">
+        <h1 class="hero-title">Ψυχοθεραπεία &amp; Συμβουλευτική</h1>
+        <p class="hero-subtitle">Βρείτε την κατάλληλη υποστήριξη για σχέση, συναισθηματική διαχείριση και κρίσιμες καταστάσεις.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-padding">
+      <div class="container">
+        <div class="section-header section-alt-coral mb-10">
+          <h2 class="section-title">Κατηγορία Υπηρεσιών</h2>
+          <p class="section-subtitle">Επιλέξτε την υποκατηγορία που σας ταιριάζει και διαβάστε περισσότερα στην ειδική σελίδα.</p>
+        </div>
+
+        <div class="services-grid grid grid-3">
+          <a href="/counseling" class="service-card card">
+            <div class="service-icon">💬</div>
+            <h3>Συμβουλευτική και Ψυχοθεραπεία</h3>
+            <p>Ατομικές συνεδρίες για διαχείριση άγχους, κατάθλιψης και συναισθηματικών δυσκολιών.</p>
+          </a>
+          <a href="/couples-counseling" class="service-card card">
+            <div class="service-icon">💕</div>
+            <h3>Συμβουλευτική Ζεύγους</h3>
+            <p>Ενίσχυση επικοινωνίας, επίλυση συγκρούσεων και ανάκτηση εμπιστοσύνης στη σχέση.</p>
+          </a>
+          <a href="/group-therapy" class="service-card card">
+            <div class="service-icon">👥</div>
+            <h3>Ομαδική Θεραπεία</h3>
+            <p>Δυναμικές ομάδας για κοινωνική υποστήριξη, ανάπτυξη δεξιοτήτων και αίσθηση κοινότητας.</p>
+          </a>
+          <a href="/sexuality" class="service-card card">
+            <div class="service-icon">💗</div>
+            <h3>Σεξουαλικότητα</h3>
+            <p>Συμβουλευτική για θέματα σεξουαλικής υγείας, σχέσεων και σεξουαλικές δυσλειτουργίες.</p>
+          </a>
+          <a href="/violence-forms" class="service-card card">
+            <div class="service-icon">🛡️</div>
+            <h3>Μορφές Βίας</h3>
+            <p>Υποστήριξη σε περιστατικά ενδοοικογενειακής βίας, σεξουαλικής βίας και κακοποίησης.</p>
+          </a>
+          <a href="/career-guidance" class="service-card card">
+            <div class="service-icon">💼</div>
+            <h3>Επαγγελματικός Προσανατολισμός</h3>
+            <p>Καθοδήγηση επιλογής σπουδών και καριέρας με πρακτικά βήματα προς την επαγγελματική σας εξέλιξη.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .hero-section {
+    background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
+    color: #111111;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+    color: #6D5843;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.1rem;
+    color: #6D5843;
+    max-width: 660px;
+  }
+
+  .services-grid {
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    display: block;
+    padding: 2rem;
+    border: 1px solid #E7D2C1;
+    border-radius: 20px;
+    color: inherit;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  }
+
+  .service-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-card h3 {
+    margin-bottom: 0.75rem;
+  }
+
+  .service-card p {
+    color: #6D5843;
+    line-height: 1.75;
+  }
+
+  @media (max-width: 768px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

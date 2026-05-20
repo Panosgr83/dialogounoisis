@@ -1,0 +1,660 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Σεμινάρια - Διά... Λόγου Νόησις" description="Εκπαιδευτικά σεμινάρια για ψυχική υγεία, προσωπική ανάπτυξη και επαγγελματική εξέλιξη">
+  <Header />
+  
+  <main class="page-content">
+    <div class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Σεμινάρια</h1>
+          <p class="hero-subtitle">Εκπαιδευτικά προγράμματα για προσωπική και επαγγελματική ανάπτυξη</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <div class="container">
+        <div class="content-grid">
+          <div class="main-content">
+            <section class="intro-section">
+              <h2>Εκπαιδευτικά Σεμινάρια</h2>
+              <p>Το κέντρο μας προσφέρει ένα ευρύ φάσμα εκπαιδευτικών σεμιναρίων που στοχεύουν στην ενημέρωση, την εκπαίδευση και την ανάπτυξη δεξιοτήτων σε θέματα ψυχικής υγείας. Τα σεμινάριά μας απευθύνονται σε επαγγελματίες υγείας, εκπαιδευτικούς, γονείς και το ευρύ κοινό.</p>
+              
+              <p>Μέσω διαδραστικών μεθόδων διδασκαλίας, πρακτικών ασκήσεων και βιωματικών εργαστηρίων, οι συμμετέχοντες αποκτούν γνώσεις και δεξιότητες που μπορούν να εφαρμόσουν στην καθημερινή τους ζωή και εργασία.</p>
+            </section>
+
+            <section class="categories-section">
+              <h2>Κατηγορίες Σεμιναρίων</h2>
+              <div class="categories-grid">
+                <div class="category-card">
+                  <div class="category-icon">🧠</div>
+                  <h3>Ψυχική Υγεία</h3>
+                  <p>Σεμινάρια για την κατανόηση και αντιμετώπιση ψυχικών διαταραχών</p>
+                </div>
+                <div class="category-card">
+                  <div class="category-icon">👨‍👩‍👧‍👦</div>
+                  <h3>Οικογενειακές Σχέσεις</h3>
+                  <p>Εκπαίδευση για γονείς και βελτίωση οικογενειακών δυναμικών</p>
+                </div>
+                <div class="category-card">
+                  <div class="category-icon">💼</div>
+                  <h3>Επαγγελματική Ανάπτυξη</h3>
+                  <p>Σεμινάρια για επαγγελματίες υγείας και εκπαιδευτικούς</p>
+                </div>
+                <div class="category-card">
+                  <div class="category-icon">🌱</div>
+                  <h3>Προσωπική Ανάπτυξη</h3>
+                  <p>Ανάπτυξη δεξιοτήτων ζωής και συναισθηματικής νοημοσύνης</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="seminars-list-section">
+              <h2>Διαθέσιμα Σεμινάρια</h2>
+              <div class="seminars-list">
+                <div class="seminar-item">
+                  <h3>Διαχείριση Άγχους και Στρες</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 6 ώρες (1 ημέρα)</p>
+                    <p><strong>Στόχος:</strong> Εκμάθηση τεχνικών διαχείρισης άγχους και στρες</p>
+                    <p><strong>Περιεχόμενο:</strong> Αναγνώριση συμπτωμάτων, τεχνικές χαλάρωσης, mindfulness, διαχείριση χρόνου</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Συμβουλευτική Γονέων</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 12 ώρες (2 ημέρες)</p>
+                    <p><strong>Στόχος:</strong> Ανάπτυξη αποτελεσματικών γονεϊκών δεξιοτήτων</p>
+                    <p><strong>Περιεχόμενο:</strong> Θετική πειθαρχία, επικοινωνία με παιδιά, διαχείριση συμπεριφοράς</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Αντιμετώπιση Κατάθλιψης</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 8 ώρες (1 ημέρα)</p>
+                    <p><strong>Στόχος:</strong> Κατανόηση και αντιμετώπιση της κατάθλιψης</p>
+                    <p><strong>Περιεχόμενο:</strong> Συμπτώματα, αίτια, θεραπευτικές προσεγγίσεις, πρόληψη υποτροπής</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Επικοινωνιακές Δεξιότητες</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 6 ώρες (1 ημέρα)</p>
+                    <p><strong>Στόχος:</strong> Βελτίωση της διαπροσωπικής επικοινωνίας</p>
+                    <p><strong>Περιεχόμενο:</strong> Ενεργητική ακρόαση, μη λεκτική επικοινωνία, διαχείριση συγκρούσεων</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Τραύμα και Μετατραυματικό Στρες</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 10 ώρες (1.5 ημέρες)</p>
+                    <p><strong>Στόχος:</strong> Κατανόηση και αντιμετώπιση τραυματικών εμπειριών</p>
+                    <p><strong>Περιεχόμενο:</strong> Τύποι τραύματος, συμπτώματα PTSD, θεραπευτικές προσεγγίσεις</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Συναισθηματική Νοημοσύνη</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 8 ώρες (1 ημέρα)</p>
+                    <p><strong>Στόχος:</strong> Ανάπτυξη συναισθηματικών δεξιοτήτων</p>
+                    <p><strong>Περιεχόμενο:</strong> Αναγνώριση συναισθημάτων, ρύθμιση, εμπάθεια, κοινωνικές δεξιότητες</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Διαχείριση Θυμού</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 6 ώρες (1 ημέρα)</p>
+                    <p><strong>Στόχος:</strong> Εκμάθηση τεχνικών ελέγχου θυμού</p>
+                    <p><strong>Περιεχόμενο:</strong> Αίτια θυμού, προειδοποιητικά σημάδια, τεχνικές αυτοελέγχου</p>
+                  </div>
+                </div>
+
+                <div class="seminar-item">
+                  <h3>Αυτοεκτίμηση και Αυτοπεποίθηση</h3>
+                  <div class="seminar-details">
+                    <p><strong>Διάρκεια:</strong> 8 ώρες (1 ημέρα)</p>
+                    <p><strong>Στόχος:</strong> Ενίσχυση της αυτοεκτίμησης και αυτοπεποίθησης</p>
+                    <p><strong>Περιεχόμενο:</strong> Αυτογνωσία, θετική σκέψη, στοχοθεσία, αντιμετώπιση αποτυχιών</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="target-groups-section">
+              <h2>Ομάδες Στόχου</h2>
+              <div class="target-groups">
+                <div class="group-item">
+                  <h3>Επαγγελματίες Υγείας</h3>
+                  <ul>
+                    <li>Ψυχολόγοι και ψυχίατροι</li>
+                    <li>Κοινωνικοί λειτουργοί</li>
+                    <li>Νοσηλευτές</li>
+                    <li>Φυσιοθεραπευτές</li>
+                  </ul>
+                </div>
+                <div class="group-item">
+                  <h3>Εκπαιδευτικοί</h3>
+                  <ul>
+                    <li>Δάσκαλοι και καθηγητές</li>
+                    <li>Σχολικοί σύμβουλοι</li>
+                    <li>Διευθυντές σχολείων</li>
+                    <li>Εκπαιδευτικό προσωπικό</li>
+                  </ul>
+                </div>
+                <div class="group-item">
+                  <h3>Γονείς και Οικογένειες</h3>
+                  <ul>
+                    <li>Γονείς παιδιών όλων των ηλικιών</li>
+                    <li>Μονογονεϊκές οικογένειες</li>
+                    <li>Ανάδοχοι γονείς</li>
+                    <li>Παππούδες και γιαγιάδες</li>
+                  </ul>
+                </div>
+                <div class="group-item">
+                  <h3>Ευρύ Κοινό</h3>
+                  <ul>
+                    <li>Άτομα που αναζητούν προσωπική ανάπτυξη</li>
+                    <li>Εργαζόμενοι σε στρεσογόνα περιβάλλοντα</li>
+                    <li>Άτομα με ψυχικές δυσκολίες</li>
+                    <li>Φροντιστές ηλικιωμένων</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <section class="methodology-section">
+              <h2>Μεθοδολογία Διδασκαλίας</h2>
+              <div class="methodology-list">
+                <div class="method-item">
+                  <h3>Διαδραστικές Παρουσιάσεις</h3>
+                  <p>Θεωρητικό υπόβαθρο με πρακτικά παραδείγματα και συζήτηση</p>
+                </div>
+                <div class="method-item">
+                  <h3>Βιωματικά Εργαστήρια</h3>
+                  <p>Πρακτική εξάσκηση μέσω ρόλων και προσομοιώσεων</p>
+                </div>
+                <div class="method-item">
+                  <h3>Ομαδικές Δραστηριότητες</h3>
+                  <p>Συνεργατική μάθηση και ανταλλαγή εμπειριών</p>
+                </div>
+                <div class="method-item">
+                  <h3>Μελέτες Περιπτώσεων</h3>
+                  <p>Ανάλυση πραγματικών περιστατικών και εφαρμογή θεωρίας</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="benefits-section">
+              <h2>Οφέλη Συμμετοχής</h2>
+              <div class="benefits-grid">
+                <div class="benefit-item">
+                  <h3>Απόκτηση Γνώσεων</h3>
+                  <p>Εμβάθυνση σε θέματα ψυχικής υγείας και προσωπικής ανάπτυξης</p>
+                </div>
+                <div class="benefit-item">
+                  <h3>Πρακτικές Δεξιότητες</h3>
+                  <p>Εκμάθηση τεχνικών που μπορούν να εφαρμοστούν άμεσα</p>
+                </div>
+                <div class="benefit-item">
+                  <h3>Δικτύωση</h3>
+                  <p>Επαφή με άλλους επαγγελματίες και ανταλλαγή εμπειριών</p>
+                </div>
+                <div class="benefit-item">
+                  <h3>Πιστοποίηση</h3>
+                  <p>Λήψη πιστοποιητικού συμμετοχής για επαγγελματική ανάπτυξη</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="registration-section">
+              <h2>Εγγραφή και Πληροφορίες</h2>
+              <div class="registration-info">
+                <h3>Διαδικασία Εγγραφής</h3>
+                <ol>
+                  <li>Επικοινωνήστε μαζί μας για διαθεσιμότητα</li>
+                  <li>Συμπληρώστε τη φόρμα εγγραφής</li>
+                  <li>Καταβάλετε το αντίτιμο συμμετοχής</li>
+                  <li>Λάβετε επιβεβαίωση και υλικό σεμιναρίου</li>
+                </ol>
+
+                <h3>Τι Περιλαμβάνεται</h3>
+                <ul>
+                  <li>Εκπαιδευτικό υλικό</li>
+                  <li>Πιστοποιητικό συμμετοχής</li>
+                  <li>Καφές και αναψυκτικά</li>
+                  <li>Υποστήριξη μετά το σεμινάριο</li>
+                </ul>
+              </div>
+            </section>
+          </div>
+
+          <div class="sidebar">
+            <div class="contact-card">
+              <h3>Πληροφορίες Σεμιναρίων</h3>
+              <p>Επικοινωνήστε μαζί μας για περισσότερες πληροφορίες και εγγραφές</p>
+              <div class="contact-info">
+                <p><strong>Τηλέφωνα:</strong><br>+30 2169006856<br>+30 6972898339</p>
+                <p><strong>Email:</strong><br>dialogounoisis@gmail.com</p>
+              </div>
+              <a href="#contact" class="btn btn-fistiki">Επικοινωνία</a>
+            </div>
+
+            <div class="upcoming-seminars">
+              <h3>Επερχόμενα Σεμινάρια</h3>
+              <div class="seminar-schedule">
+                <div class="schedule-item">
+                  <h4>Διαχείριση Άγχους</h4>
+                  <p>15 Φεβρουαρίου 2025</p>
+                  <p>09:00 - 17:00</p>
+                </div>
+                <div class="schedule-item">
+                  <h4>Συμβουλευτική Γονέων</h4>
+                  <p>22-23 Φεβρουαρίου 2025</p>
+                  <p>09:00 - 17:00</p>
+                </div>
+                <div class="schedule-item">
+                  <h4>Συναισθηματική Νοημοσύνη</h4>
+                  <p>8 Μαρτίου 2025</p>
+                  <p>09:00 - 17:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pricing-info">
+              <h3>Τιμές Σεμιναρίων</h3>
+              <ul>
+                <li>Ημερήσια σεμινάρια: €80-120</li>
+                <li>Διήμερα σεμινάρια: €150-200</li>
+                <li>Εκπτώσεις για ομάδες 5+ ατόμων</li>
+                <li>Ειδικές τιμές για φοιτητές</li>
+              </ul>
+            </div>
+
+            <div class="testimonials">
+              <h3>Αξιολογήσεις Συμμετεχόντων</h3>
+              <blockquote>
+                "Εξαιρετικό σεμινάριο με πρακτικές συμβουλές που εφαρμόζω καθημερινά στη δουλειά μου."
+                <cite>- Μαρία Κ., Ψυχολόγος</cite>
+              </blockquote>
+              <blockquote>
+                "Με βοήθησε να κατανοήσω καλύτερα τα παιδιά μου και να βελτιώσω την επικοινωνία μας."
+                <cite>- Γιάννης Π., Γονέας</cite>
+              </blockquote>
+            </div>
+
+            <div class="related-services">
+              <h3>Σχετικές Υπηρεσίες</h3>
+              <ul>
+                <li><a href="/counseling">Συμβουλευτική και Ψυχοθεραπεία</a></li>
+                <li><a href="/group-therapy">Ομαδική Θεραπεία</a></li>
+                <li><a href="/parent-counseling">Συμβουλευτική Γονέων</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>
+
+<style>
+  .page-content {
+    padding-top: 100px;
+  }
+
+  .hero-section {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+
+  .content-section {
+    padding: 4rem 0;
+    background: #FFF5EC;
+  }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+  }
+
+  .main-content {
+    background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .intro-section,
+  .categories-section,
+  .seminars-list-section,
+  .target-groups-section,
+  .methodology-section,
+  .benefits-section,
+  .registration-section {
+    margin-bottom: 3rem;
+  }
+
+  .intro-section h2,
+  .categories-section h2,
+  .seminars-list-section h2,
+  .target-groups-section h2,
+  .methodology-section h2,
+  .benefits-section h2,
+  .registration-section h2 {
+    color: #111111;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #8b5cf6;
+    padding-bottom: 0.5rem;
+  }
+
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .category-card {
+    background: #FFF5EC;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #E7D2C1;
+    transition: transform 0.3s ease;
+  }
+
+  .category-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .category-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .category-card h3 {
+    color: #111111;
+    margin-bottom: 0.5rem;
+  }
+
+  .seminars-list {
+    display: grid;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .seminar-item {
+    background: #FFF5EC;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #8b5cf6;
+  }
+
+  .seminar-item h3 {
+    color: #111111;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+  }
+
+  .seminar-details p {
+    margin-bottom: 0.5rem;
+    color: #4b5563;
+  }
+
+  .seminar-details strong {
+    color: #111111;
+  }
+
+  .target-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .group-item {
+    background: #FFF5EC;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #E7D2C1;
+  }
+
+  .group-item h3 {
+    color: #111111;
+    margin-bottom: 1rem;
+  }
+
+  .group-item ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .group-item li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+  }
+
+  .group-item li::before {
+    content: '•';
+    color: #8b5cf6;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+  }
+
+  .methodology-list {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .method-item {
+    background: #FFF5EC;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #8b5cf6;
+  }
+
+  .method-item h3 {
+    color: #111111;
+    margin-bottom: 0.5rem;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .benefit-item {
+    background: #FFF5EC;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #E7D2C1;
+    text-align: center;
+  }
+
+  .benefit-item h3 {
+    color: #111111;
+    margin-bottom: 0.5rem;
+  }
+
+  .registration-info {
+    margin-top: 2rem;
+  }
+
+  .registration-info h3 {
+    color: #111111;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+  }
+
+  .registration-info ol,
+  .registration-info ul {
+    padding-left: 1.5rem;
+  }
+
+  .registration-info li {
+    margin-bottom: 0.5rem;
+    color: #4b5563;
+  }
+
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .contact-card,
+  .upcoming-seminars,
+  .pricing-info,
+  .testimonials,
+  .related-services {
+    background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .contact-card h3,
+  .upcoming-seminars h3,
+  .pricing-info h3,
+  .testimonials h3,
+  .related-services h3 {
+    color: #111111;
+    margin-bottom: 1rem;
+  }
+
+  .contact-info {
+    margin: 1.5rem 0;
+  }
+
+  .contact-info p {
+    margin-bottom: 1rem;
+    color: #6D5843;
+  }
+
+  .seminar-schedule {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .schedule-item {
+    background: #FFF5EC;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 3px solid #8b5cf6;
+  }
+
+  .schedule-item h4 {
+    color: #111111;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+  }
+
+  .schedule-item p {
+    color: #6D5843;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .pricing-info ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .pricing-info li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+  }
+
+  .pricing-info li::before {
+    content: '€';
+    color: #8b5cf6;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+  }
+
+  .testimonials blockquote {
+    background: #FFF5EC;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 3px solid #8b5cf6;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .testimonials cite {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #6D5843;
+    font-style: normal;
+  }
+
+  .related-services ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .related-services li {
+    margin-bottom: 0.5rem;
+  }
+
+  .related-services a {
+    color: #8b5cf6;
+    transition: color 0.3s ease;
+  }
+
+  .related-services a:hover {
+    color: #7c3aed;
+  }
+
+  @media (max-width: 768px) {
+    .content-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+
+    .categories-grid,
+    .target-groups,
+    .benefits-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

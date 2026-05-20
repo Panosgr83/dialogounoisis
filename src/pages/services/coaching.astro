@@ -1,0 +1,113 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout title="Coaching & Ανάπτυξη - Διά... Λόγου Νόησις" description="Σελίδα υπηρεσιών για Life Coaching, NLP Coaching και επαγγελματικό προσανατολισμό.">
+  <Header />
+  <main class="page-content">
+    <section class="hero-section section-padding">
+      <div class="container text-center">
+        <h1 class="hero-title">Coaching &amp; Ανάπτυξη</h1>
+        <p class="hero-subtitle">Βελτιώστε τον εαυτό σας με εξειδικευμένο coaching και επαγγελματική καθοδήγηση.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-padding">
+      <div class="container">
+        <div class="section-header section-alt-fistiki mb-10">
+          <h2 class="section-title">Υποκατηγορίες Coaching</h2>
+          <p class="section-subtitle">Επιλέξτε τη διαδρομή που σας ταιριάζει: προσωπική ανάπτυξη, NLP ή επαγγελματική κατεύθυνση.</p>
+        </div>
+
+        <div class="services-grid grid grid-3">
+          <a href="/life-coaching" class="service-card card">
+            <div class="service-icon">🌟</div>
+            <h3>Life Coaching</h3>
+            <p>Στόχοι προσωπικής ανάπτυξης, αυτογνωσίας και balance ζωής.</p>
+          </a>
+          <a href="/nlp-coaching" class="service-card card">
+            <div class="service-icon">🧠</div>
+            <h3>NLP Coaching</h3>
+            <p>Τεχνικές νευρογλωσσικής αναδόμησης για συνέπεια, αυτοπεποίθηση και αλλαγή.</p>
+          </a>
+          <a href="/career-guidance" class="service-card card">
+            <div class="service-icon">💼</div>
+            <h3>Επαγγελματικός Προσανατολισμός</h3>
+            <p>Καθοδήγηση επιλογής καριέρας και χρήση ψυχομετρικών τεστ.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .hero-section {
+    background: linear-gradient(135deg, #FFF0E9 0%, #dbeafe 100%);
+    color: #111111;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+    color: #6D5843;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.1rem;
+    color: #6D5843;
+    max-width: 660px;
+  }
+
+  .services-grid {
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    display: block;
+    padding: 2rem;
+    border: 1px solid #E7D2C1;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: inherit;
+  }
+
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  }
+
+  .service-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-card h3 {
+    margin-bottom: 0.75rem;
+  }
+
+  .service-card p {
+    color: #6D5843;
+    line-height: 1.75;
+  }
+
+  @media (max-width: 768px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,97 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Reviews from '../components/Reviews.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Διά... Λόγου Νόησις - Κέντρο Ψυχικής Υγείας" description="Κέντρο Ψυχικής Υγείας με απλή αρχική σελίδα και καθαρές υπηρεσίες σε εσωτερικές σελίδες.">
+  <Header />
+  <Hero />
+
+  <section class="overview section-padding">
+    <div class="container">
+      <div class="section-header section-alt-coral text-center mb-10">
+        <h2 class="section-title">Τι παρέχουμε</h2>
+        <p class="section-subtitle">Στο κέντρο μας παρέχουμε τις εξής υπηρεσίες.</p>
+      </div>
+
+      <div class="categories-grid grid grid-3">
+        <a href="/counseling" class="category-card card">
+          <div class="category-icon">🧠</div>
+          <h3>Ατομική Συμβουλευτική &amp; Ψυχοθεραπεία</h3>
+          <p>Υποστήριξη για καθημερινές προκλήσεις, συναισθηματική διαχείριση και προσωπική εξέλιξη.</p>
+        </a>
+
+        <a href="/parent-counseling" class="category-card card">
+          <div class="category-icon">👪</div>
+          <h3>Συμβουλευτική Γονέων</h3>
+          <p>Καθοδήγηση για την επικοινωνία με τα παιδιά και τη διαχείριση συμπεριφορών.</p>
+        </a>
+
+        <a href="/career-guidance" class="category-card card">
+          <div class="category-icon">🎓</div>
+          <h3>Επαγγελματικός Προσανατολισμός</h3>
+          <p>Στοχευμένη καθοδήγηση για καριέρα, σπουδές και επαγγελματική πορεία.</p>
+        </a>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="/services" class="btn btn-coral">Προβολή όλων των υπηρεσιών</a>
+      </div>
+    </div>
+  </section>
+
+  <Reviews />
+  <Contact />
+  <Footer />
+</Layout>
+
+<style>
+  .overview {
+    background: #FFF5EC;
+  }
+
+  .category-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    padding: 2rem;
+    border: 1px solid #E7D2C1;
+    border-radius: 24px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .category-card:hover {
+    transform: translateY(-5px);
+    border-color: #D9735D;
+    box-shadow: 0 20px 40px rgba(102, 126, 234, 0.12);
+  }
+
+  .category-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .category-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .category-card p {
+    color: #6D5843;
+    line-height: 1.75;
+  }
+
+  .mt-12 {
+    margin-top: 3rem;
+  }
+
+  @media (max-width: 768px) {
+    .categories-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

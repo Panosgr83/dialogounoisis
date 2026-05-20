@@ -1,0 +1,233 @@
+---
+---
+
+<header class="header">
+  <nav class="nav">
+    <div class="container">
+      <div class="nav-content">
+        <div class="logo">
+          <img src="/Untitled.jpg" alt="Διά... Λόγου Νόησις" class="logo-img">
+          <div class="logo-text">
+            <h2>Διά... Λόγου Νόησις</h2>
+            <p>Κέντρο Ψυχικής Υγείας</p>
+          </div>
+        </div>
+        
+        <div class="nav-menu" id="nav-menu">
+          <a href="/" class="nav-link">Αρχική</a>
+          <a href="/services" class="nav-link">Υπηρεσίες</a>
+          <a href="/about" class="nav-link">Βιογραφικό</a>
+          <a href="/#contact" class="nav-link">Επικοινωνία</a>
+        </div>
+        
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<style>
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(135deg, rgba(255, 240, 233, 0.95) 0%, rgba(224, 231, 255, 0.95) 100%);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    transition: all 0.3s ease;
+  }
+
+  .nav {
+    padding: 1rem 0;
+  }
+
+  .nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .logo-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .logo-text h2 {
+    color: #D9735D;
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .logo-text p {
+    color: #1e4f8f;
+    font-size: 0.9rem;
+    font-weight: bold;
+  }
+
+  .nav-menu {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .nav-link {
+    color: #333;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+  }
+
+  .nav-link:hover {
+    color: #D9735D;
+    background: rgba(37, 99, 235, 0.1);
+  }
+
+  .nav-dropdown {
+    position: relative;
+  }
+
+  .dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
+    min-width: 250px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    padding: 1rem 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+  }
+
+  .nav-dropdown:hover .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .dropdown-content a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: #333;
+    transition: all 0.3s ease;
+  }
+
+  .dropdown-content a:hover {
+    background: #FFF5EC;
+    color: #D9735D;
+  }
+
+  .nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+  }
+
+  .nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background: #333;
+    transition: all 0.3s ease;
+  }
+
+  @media (max-width: 768px) {
+    .logo-text h2 {
+      font-size: 1.2rem;
+    }
+    
+    .logo-text p {
+      font-size: 0.8rem;
+    }
+    
+    .nav-menu {
+      position: fixed;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
+      flex-direction: column;
+      padding: 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      transform: translateY(-100%);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .nav-menu.active {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .nav-dropdown {
+      width: 100%;
+    }
+
+    .dropdown-content {
+      position: static;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      box-shadow: none;
+      background: #FFF5EC;
+      margin-top: 0.5rem;
+      border-radius: 4px;
+    }
+
+    .nav-toggle {
+      display: flex;
+    }
+
+    .nav-toggle.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .nav-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(7px, -6px);
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    navToggle?.addEventListener('click', function() {
+      navMenu?.classList.toggle('active');
+      navToggle.classList.toggle('active');
+    });
+
+    // Close menu when clicking on a link
+    const navLinks = document.querySelectorAll('.nav-link');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu?.classList.remove('active');
+        navToggle?.classList.remove('active');
+      });
+    });
+  });
+</script>

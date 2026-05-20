@@ -1,0 +1,43 @@
+📂 Δομή φακέλου: /Users/panagiotischoliasmenos/dialogou-noisis
+- 📄 astro.config.mjs
+- 📄 folder_structure.txt
+- 📄 package-lock.json
+- 📄 package.json
+- 📁 public
+  - 📄 Ομαδική θεραπεία.docx
+  - 📄 Συμβουλευτική Ζεύγους.docx
+  - 📄 Συμβουλευτική γονέων.docx
+  - 📄 Σεμινάρια.docx
+  - 📄 Σεξουαλικότητα.docx
+  - 📄 favicon.svg
+  - 📄 Untitled-2.jpg
+  - 📄 Untitled.jpg
+- 📄 README.md
+- 📁 src
+  - 📁 assets
+    - 📄 astro.svg
+    - 📄 background.svg
+  - 📁 components
+    - 📄 About.astro
+    - 📄 Contact.astro
+    - 📄 Footer.astro
+    - 📄 Header.astro
+    - 📄 Hero.astro
+    - 📄 Services.astro
+    - 📄 Welcome.astro
+  - 📁 layouts
+    - 📄 Layout.astro
+  - 📁 pages
+    - 📄 career-guidance.astro
+    - 📄 couples-counseling.astro
+    - 📄 depu.astro
+    - 📄 group-therapy.astro
+    - 📄 index.astro
+    - 📄 life-coaching.astro
+    - 📄 nlp-coaching.astro
+    - 📄 parent-counseling.astro
+    - 📄 seminars.astro
+    - 📄 sexuality.astro
+    - 📄 violence-forms.astro
+- 📄 tree10.sh
+- 📄 tsconfig.json
